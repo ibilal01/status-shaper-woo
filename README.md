@@ -1,73 +1,72 @@
-# Welcome to your Lovable project
 
-## Project info
+# WooCommerce Custom Order Statuses Plugin
 
-**URL**: https://lovable.dev/projects/a99179ff-8e50-4f65-b5c1-0a2914fd4e32
+A powerful WordPress plugin that allows you to create and manage custom order statuses for WooCommerce.
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- **Easy Status Creation**: Add new custom order statuses through an intuitive admin interface
+- **Color Customization**: Assign custom colors to each status for better visual organization
+- **WooCommerce Integration**: Seamlessly integrates with WooCommerce's order management system
+- **Database Management**: Efficiently stores custom statuses in a dedicated database table
+- **Admin Interface**: Clean, user-friendly interface for managing all custom statuses
+- **Default Statuses**: Comes with pre-configured useful statuses like "Awaiting Shipment", "Partially Shipped", and "Backordered"
 
-**Use Lovable**
+## Installation
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/a99179ff-8e50-4f65-b5c1-0a2914fd4e32) and start prompting.
+1. Upload the plugin file `woocommerce-custom-order-statuses.php` to your `/wp-content/plugins/` directory
+2. Activate the plugin through the 'Plugins' menu in WordPress
+3. Navigate to WooCommerce > Custom Statuses to start creating your custom order statuses
 
-Changes made via Lovable will be committed automatically to this repo.
+## Usage
 
-**Use your preferred IDE**
+### Adding a New Status
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+1. Go to WooCommerce > Custom Statuses in your WordPress admin
+2. Fill in the form with:
+   - **Status Key**: A unique identifier (e.g., "awaiting-payment")
+   - **Status Label**: The display name (e.g., "Awaiting Payment")
+   - **Status Color**: Choose a color for the status badge
+   - **Description**: Optional description of what this status means
+3. Click "Add Status"
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Managing Existing Statuses
 
-Follow these steps:
+- View all your custom statuses in the table
+- Delete statuses you no longer need
+- See which statuses are active
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Using Custom Statuses
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Once created, your custom statuses will appear:
+- In the order status dropdown when editing orders
+- In order lists with their custom colors
+- In WooCommerce reports and analytics
 
-# Step 3: Install the necessary dependencies.
-npm i
+## Technical Details
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+- **Database Table**: Creates `wp_wc_custom_order_statuses` table to store custom statuses
+- **WordPress Integration**: Uses WordPress hooks and filters for seamless integration
+- **Security**: Includes nonce verification and data sanitization
+- **AJAX**: Uses AJAX for smooth admin interactions
 
-**Edit a file directly in GitHub**
+## Default Statuses Included
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+The plugin comes with three useful default statuses:
+- **Awaiting Shipment** (Orange) - Order is ready to be shipped
+- **Partially Shipped** (Blue) - Some items have been shipped
+- **Backordered** (Red) - Items are on backorder
 
-**Use GitHub Codespaces**
+## Requirements
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- WordPress 5.0 or higher
+- WooCommerce 5.0 or higher
+- PHP 7.0 or higher
 
-## What technologies are used for this project?
+## Support
 
-This project is built with:
+For support and feature requests, please contact the plugin developer.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## License
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/a99179ff-8e50-4f65-b5c1-0a2914fd4e32) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+This plugin is licensed under GPL v2 or later.
