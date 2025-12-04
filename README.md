@@ -69,4 +69,4 @@ For support and feature requests, please contact the plugin developer.
 
 ## License
 
-This plugin is licensed under GPL v2 or later.
+This plugin is licensed under GPL v2 or later...
